@@ -1,0 +1,14 @@
+node_modules/
+frontend/node_modules/
+dist/
+.angular/
+*.log
+.env
+.env.local
+.DS_Store
+*.iml
+.idea/
+target/
+*.class
+*.jar
+*.war

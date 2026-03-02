@@ -40,6 +40,7 @@
         },
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
+          "options": { "proxyConfig": "proxy.conf.json" },
           "configurations": {
             "production": { "buildTarget": "beneficio-frontend:build:production" },
             "development": { "buildTarget": "beneficio-frontend:build:development" }
@@ -58,5 +59,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "619544b7-632e-419f-b448-0515297751bb"
   }
 }
